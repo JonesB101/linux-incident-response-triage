@@ -1,0 +1,3 @@
+ 07:37:55 up 23 min,  1 user,  load average: 0.40, 0.49, 0.39
+USER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU  WHAT
+brandonj          -                03:15           0.00s   ?    lightdm --session-child 13 20

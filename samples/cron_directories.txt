@@ -1,0 +1,51 @@
+-rw-r--r-- 1 root root 1042 Jun 13  2025 /etc/crontab
+
+/etc/cron.d:
+total 24
+drwxr-xr-x 1 root root   86 May 12 05:30 .
+drwxr-xr-x 1 root root 5366 May 15 07:30 ..
+-rw-r--r-- 1 root root  188 Jan  2 09:41 e2scrub_all
+-rw-r--r-- 1 root root  607 Nov  9  2022 john
+-rw-r--r-- 1 root root  140 Mar 10  2024 ntpsec
+-rw-r--r-- 1 root root  712 Dec  4  2024 php
+-rw-r--r-- 1 root root  102 Jun 13  2025 .placeholder
+-rw-r--r-- 1 root root  400 Jan 15  2024 sysstat
+
+/etc/cron.daily:
+total 32
+drwxr-xr-x 1 root root  126 May 12 05:30 .
+drwxr-xr-x 1 root root 5366 May 15 07:30 ..
+-rwxr-xr-x 1 root root  539 Dec  5 05:21 apache2
+-rwxr-xr-x 1 root root 1478 Jun 24  2025 apt-compat
+-rwxr-xr-x 1 root root  123 May 27  2025 dpkg
+-rwxr-xr-x 1 root root  413 May 12  2025 lighttpd
+-rwxr-xr-x 1 root root  377 Jul 14  2024 logrotate
+-rwxr-xr-x 1 root root 1395 May  2  2025 man-db
+-rw-r--r-- 1 root root  102 Jun 13  2025 .placeholder
+-rwxr-xr-x 1 root root  526 Jan 15  2024 sysstat
+
+/etc/cron.hourly:
+total 4
+drwxr-xr-x 1 root root   24 Jan 27 17:29 .
+drwxr-xr-x 1 root root 5366 May 15 07:30 ..
+-rw-r--r-- 1 root root  102 Jun 13  2025 .placeholder
+
+/etc/cron.monthly:
+total 4
+drwxr-xr-x 1 root root   24 Jan 27 17:29 .
+drwxr-xr-x 1 root root 5366 May 15 07:30 ..
+-rw-r--r-- 1 root root  102 Jun 13  2025 .placeholder
+
+/etc/cron.weekly:
+total 12
+drwxr-xr-x 1 root root   42 May 12 05:30 .
+drwxr-xr-x 1 root root 5366 May 15 07:30 ..
+-rwxr-xr-x 1 root root 1055 May  2  2025 man-db
+-rw-r--r-- 1 root root  102 Jun 13  2025 .placeholder
+-rwxr-xr-x 1 root root  322 Mar 25  2025 tor
+
+/etc/cron.yearly:
+total 4
+drwxr-xr-x 1 root root   24 Jan 27 17:29 .
+drwxr-xr-x 1 root root 5366 May 15 07:30 ..
+-rw-r--r-- 1 root root  102 Jun 13  2025 .placeholder
